@@ -1,28 +1,27 @@
 # PetX
 
-自定义 Agent 桌宠素材库。按角色保存可分享的制作素材、预览和可安装成品。PetX 不启动 Agent、不监听会话，也不提供独立桌宠运行时。
+**English** · [简体中文](README.zh-CN.md)
 
-## 角色
+A collection of custom pets for AI agents. Browse the artwork and motion previews on GitHub, or install a finished pet in a compatible client. PetX does not run agents, read their conversations, or provide its own desktop runtime.
 
-| Pet | 已归档平台 | 安装 | 素材 |
-| --- | --- | --- | --- |
-| [Frost Dragon · 高冷龙女](pets/frost-dragon/) | Codex 桌面端 v2 格式 | [Agent 安装指引](pets/frost-dragon/README.md#安装指引供-agent-执行) | [动效](pets/frost-dragon/preview/motion.gif) · [制作记录](pets/frost-dragon/docs/production.md) |
+## Pet gallery
 
-## 交给 Agent 安装
+### Frost Dragon · 高冷龙女
 
-先让 Agent 打开所选角色的安装指引。仓库可公开读取，安装只需对应成品。阅读说明不等于授权安装。
+<a href="pets/frost-dragon/source/canonical-base.png"><img src="pets/frost-dragon/source/canonical-base.png" alt="Frost Dragon, a silver-haired dragon with pale violet wings and a small blue companion" width="300"></a>
 
-> 请按 Frost Dragon 的安装指引，把它安装到这台电脑的 Codex 桌面端。不要覆盖现有 Pet，也不要替我切换当前 Pet。
+A quiet, silver-haired dragon who gets to work at her laptop. The illustration is the character's production artwork. The animation preview shows the actual Codex package in motion.
 
-## 多 Agent 兼容
+[Watch the animation](pets/frost-dragon/preview/motion.gif) · [See all poses](pets/frost-dragon/preview/contact-sheet.png) · [Install in Codex](pets/frost-dragon/README.md#installation-for-agents)
 
-[兼容清单](docs/compatibility.md)分别记录图集格式、安装方式和会话状态是否验证。复用同一成品时，新增说明指向原文件，不复制图集。只有目标需要不同格式时，才增加独立成品。
+## Install with an agent
 
-## 目录
-- `pets/<pet-id>/source/`：设计原稿、基准图和参考素材。
-- `pets/<pet-id>/preview/`：动效和动作对照图。
-- `pets/<pet-id>/targets/<agent>/`：目标客户端的成品。
-- `pets/<pet-id>/docs/`：制作说明和提示词。
-- `docs/compatibility.md`：各客户端和集成方式的验证范围。
+Point your agent at the pet's installation guide. It lists the files to copy, how to find the active pet directory, and how to verify the installation without overwriting an existing pet.
 
-参阅[贡献指南](CONTRIBUTING.md)、[素材来源与授权状态](ASSET_SOURCES.md)和[许可说明](LICENSING.md)。
+> Install Frost Dragon in Codex Desktop on this computer using the linked guide. Do not overwrite an existing pet or change my active pet.
+
+## Compatibility and contributing
+
+Codex Desktop v2 is the packaged format for Frost Dragon. The [compatibility notes (Chinese)](docs/compatibility.md) distinguish format support from verified playback and live agent status. A compatible target can reuse the existing package. A different file format gets its own folder under `pets/<pet-id>/targets/`.
+
+See the [contribution guide (Chinese)](CONTRIBUTING.md), [asset provenance (Chinese)](ASSET_SOURCES.md), and [license scope (Chinese)](LICENSING.md). The MIT license covers original documentation, not the character artwork or pet assets.
