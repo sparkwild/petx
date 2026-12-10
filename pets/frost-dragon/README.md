@@ -3,6 +3,7 @@
 **English** · [简体中文](README.zh-CN.md)
 
 <a href="source/canonical-base.png"><img src="source/canonical-base.png" alt="Frost Dragon character illustration" width="300"></a>
+<a href="preview/motion.gif"><img src="preview/motion.gif" alt="Frost Dragon: three animated states from the actual Codex package" width="380"></a>
 
 A quiet, silver-haired dragon who gets to work at her laptop.
 

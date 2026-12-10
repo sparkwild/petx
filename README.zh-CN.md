@@ -9,6 +9,7 @@
 ### Frost Dragon · 高冷龙女
 
 <a href="pets/frost-dragon/source/canonical-base.png"><img src="pets/frost-dragon/source/canonical-base.png" alt="高冷龙女：银白长发、浅紫龙翼，身旁有蓝色小伙伴" width="300"></a>
+<a href="pets/frost-dragon/preview/motion.gif"><img src="pets/frost-dragon/preview/motion.gif" alt="高冷龙女：实际三态动效" width="380"></a>
 
 安静的银发龙女，工作时会打开笔记本。上图是制作时使用的角色插画，下面的动效直接展示 Codex 成品。
 

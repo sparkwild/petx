@@ -3,6 +3,7 @@
 [English](README.md) · **简体中文**
 
 <a href="source/canonical-base.png"><img src="source/canonical-base.png" alt="高冷龙女角色插画" width="300"></a>
+<a href="preview/motion.gif"><img src="preview/motion.gif" alt="高冷龙女：实际三态动效" width="380"></a>
 
 [看三态动效](preview/motion.gif) · [看全动作](preview/contact-sheet.png)
 

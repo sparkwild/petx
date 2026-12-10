@@ -9,6 +9,7 @@ A collection of custom pets for AI agents. Browse the artwork and motion preview
 ### Frost Dragon · 高冷龙女
 
 <a href="pets/frost-dragon/source/canonical-base.png"><img src="pets/frost-dragon/source/canonical-base.png" alt="Frost Dragon, a silver-haired dragon with pale violet wings and a small blue companion" width="300"></a>
+<a href="pets/frost-dragon/preview/motion.gif"><img src="pets/frost-dragon/preview/motion.gif" alt="Frost Dragon: three animated states from the actual Codex package" width="380"></a>
 
 A quiet, silver-haired dragon who gets to work at her laptop. The illustration is the character's production artwork. The animation preview shows the actual Codex package in motion.
 
