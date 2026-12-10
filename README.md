@@ -9,11 +9,13 @@ A collection of custom pets for AI agents. Browse the artwork and motion preview
 ### Frost Dragon
 
 <a href="pets/frost-dragon/source/canonical-base.png"><img src="pets/frost-dragon/source/canonical-base.png" alt="Frost Dragon, a silver-haired dragon with pale violet wings and a small blue companion" width="300"></a>
-<a href="pets/frost-dragon/preview/motion.gif"><img src="pets/frost-dragon/preview/motion.gif" alt="Frost Dragon: three animated states from the actual Codex package" width="380"></a>
+<a href="pets/frost-dragon/preview/motion-clean.gif"><img src="pets/frost-dragon/preview/motion-clean.gif" alt="Frost Dragon: three animated states from the actual Codex package" width="380"></a>
+
+Left to right: idle, working, and waiting for input.
 
 A quiet, silver-haired dragon who gets to work at her laptop. The illustration is the character's production artwork. The animation preview shows the actual Codex package in motion.
 
-[Watch the animation](pets/frost-dragon/preview/motion.gif) · [See all poses](pets/frost-dragon/preview/contact-sheet.png) · [Install in Codex](pets/frost-dragon/README.md#installation-for-agents)
+[Watch the animation](pets/frost-dragon/preview/motion-clean.gif) · [See all poses](pets/frost-dragon/preview/poses-clean.png) · [Install in Codex](pets/frost-dragon/README.md#installation-for-agents)
 
 ## Install with an agent
 
