@@ -1,0 +1,9 @@
+.DS_Store
+__MACOSX/
+.env
+.env.*
+
+# Keep raw device screenshots out of distributed assets.
+original-reference.png
+reference-chibi.png
+reference-actions.png
