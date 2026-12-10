@@ -1,12 +1,12 @@
 # PetX
 
-**English** · [简体中文](README.zh-CN.md)
+**English** · [Simplified Chinese](README.zh-CN.md)
 
 A collection of custom pets for AI agents. Browse the artwork and motion previews on GitHub, or install a finished pet in a compatible client. PetX does not run agents, read their conversations, or provide its own desktop runtime.
 
 ## Pet gallery
 
-### Frost Dragon · 高冷龙女
+### Frost Dragon
 
 <a href="pets/frost-dragon/source/canonical-base.png"><img src="pets/frost-dragon/source/canonical-base.png" alt="Frost Dragon, a silver-haired dragon with pale violet wings and a small blue companion" width="300"></a>
 <a href="pets/frost-dragon/preview/motion.gif"><img src="pets/frost-dragon/preview/motion.gif" alt="Frost Dragon: three animated states from the actual Codex package" width="380"></a>

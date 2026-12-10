@@ -1,6 +1,6 @@
-# Frost Dragon · 高冷龙女
+# Frost Dragon
 
-**English** · [简体中文](README.zh-CN.md)
+**English** · [Simplified Chinese](README.zh-CN.md)
 
 <a href="source/canonical-base.png"><img src="source/canonical-base.png" alt="Frost Dragon character illustration" width="300"></a>
 <a href="preview/motion.gif"><img src="preview/motion.gif" alt="Frost Dragon: three animated states from the actual Codex package" width="380"></a>
