@@ -3,13 +3,13 @@
 **English** · [Simplified Chinese](README.zh-CN.md)
 
 <a href="source/canonical-base.png"><img src="source/canonical-base.png" alt="Frost Dragon character illustration" width="300"></a>
-<a href="preview/motion-clean.gif"><img src="preview/motion-clean.gif" alt="Frost Dragon: three animated states from the actual Codex package" width="380"></a>
+<a href="preview/motion.gif"><img src="preview/motion.gif" alt="Frost Dragon: three animated states from the actual Codex package" width="380"></a>
 
 Left to right: idle, working, and waiting for input.
 
 A quiet, silver-haired dragon who gets to work at her laptop.
 
-[Watch the animation](preview/motion-clean.gif) · [See all poses](preview/poses-clean.png) · [See all 16 look directions](preview/look-clean.png)
+[Watch the animation](preview/motion.gif) · [See all poses](preview/contact-sheet.png) · [See all 16 look directions](preview/look-directions.png)
 
 The [Codex package](targets/codex/) contains a manifest and a transparent 1536 × 2288 WebP atlas in v2 format. The artwork above is for reference and is not an installation file. See the [production notes (Chinese)](docs/production.md) and [compatibility notes (Chinese)](../../docs/compatibility.md) for the verification scope.
 

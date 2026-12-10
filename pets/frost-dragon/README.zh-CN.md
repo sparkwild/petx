@@ -3,11 +3,11 @@
 [英文版](README.md) · **简体中文**
 
 <a href="source/canonical-base.png"><img src="source/canonical-base.png" alt="高冷龙女角色插画" width="300"></a>
-<a href="preview/motion-clean.gif"><img src="preview/motion-clean.gif" alt="高冷龙女：实际三态动效" width="380"></a>
+<a href="preview/motion.gif"><img src="preview/motion.gif" alt="高冷龙女：实际三态动效" width="380"></a>
 
 左至右：待机、工作中、等待输入。
 
-[看三态动效](preview/motion-clean.gif) · [看全动作](preview/poses-clean.png)
+[看三态动效](preview/motion.gif) · [看全动作](preview/contact-sheet.png)
 
 - [Codex 成品](targets/codex/)：`pet.json` 与 `spritesheet.webp` 配套使用，图集为 v2 透明 WebP，1536 × 2288。没有验证其他 Agent 或网页版的兼容性。
 - [设计素材](source/)：制作时生成的透明基准图。不收录原始手机截图或参考裁片。
