@@ -9,22 +9,22 @@
 ### 高冷龙女
 
 <a href="pets/frost-dragon/source/canonical-base.png"><img src="pets/frost-dragon/source/canonical-base.png" alt="高冷龙女：银白长发、浅紫龙翼，身旁有蓝色小伙伴" width="300"></a>
-<a href="pets/frost-dragon/preview/motion.gif"><img src="pets/frost-dragon/preview/motion.gif" alt="高冷龙女：实际三态动效" width="380"></a>
+<a href="pets/frost-dragon/preview/codex/v2/motion.gif"><img src="pets/frost-dragon/preview/codex/v2/motion.gif" alt="高冷龙女：实际三态动效" width="380"></a>
 
 左至右：待机、工作中、等待输入。
 
 安静的银发龙女，工作时会打开笔记本。上图是制作时使用的角色插画，下面的动效直接展示 Codex 成品。
 
-[看动效](pets/frost-dragon/preview/motion.gif) · [看全动作](pets/frost-dragon/preview/contact-sheet.png) · [Codex 安装指引](pets/frost-dragon/README.zh-CN.md#安装指引供智能体执行)
+[看动效](pets/frost-dragon/preview/codex/v2/motion.gif) · [看全动作](pets/frost-dragon/preview/codex/v2/contact-sheet.png) · [Codex 安装指引](pets/frost-dragon/README.zh-CN.md#安装指引供智能体执行)
 
 ## 交给智能体安装
 
 把角色的安装指引发给智能体。指引写明要复制哪些文件、放到哪里，以及如何在不覆盖现有桌宠的情况下验证。
 
-> 请按 高冷龙女 的安装指引，把它安装到这台电脑的 Codex 桌面端。不要覆盖现有桌宠，也不要切换我正在使用的桌宠。
+> 请按高冷龙女的安装指引，把它安装到这台电脑的 Codex 桌面端。不要覆盖现有桌宠，也不要切换我正在使用的桌宠。
 
 ## 兼容性与贡献
 
-高冷龙女 现有成品采用 Codex 桌面端 v2 格式。[兼容清单](docs/compatibility.md)区分图集兼容、实际播放和 智能体状态接入。能复用的客户端指向同一份成品，需要不同格式时才在 `pets/<pet-id>/targets/` 新增目录。
+高冷龙女 1.0.0 提供 [Codex v2 成品](pets/frost-dragon/targets/codex/v2/)。[兼容清单](docs/compatibility.md)分别记录格式解析、实际播放和智能体状态联动。兼容的客户端共用同一份成品。目录结构和旧路径迁移方式见[版本管理规范](docs/versioning.md)。
 
 参阅[贡献指南](CONTRIBUTING.md)、[素材来源](ASSET_SOURCES.md)和[许可范围](LICENSING.md)。MIT 仅适用于原创文档，不覆盖角色插画或桌宠素材。
