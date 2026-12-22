@@ -1,6 +1,6 @@
 # 高冷龙女 · 更新记录
 
-## 1.1.0 · 未发布
+## [1.1.0](https://github.com/sparkwild/petx/releases/tag/frost-dragon%401.1.0)
 
 - 新增 [Codex v3 成品](targets/codex/v3/)，英文显示名为 Frost Dragon。支持八向移动、四帧动作和 16 向注视。提供[离线预览](preview/codex/v3/preview.html)、[八向动效](preview/codex/v3/movement.gif)和[验证记录](docs/codex/v3/validation.md)。
 - 桌面 V3 已独立安装并通过配置读回和离线加载检查。原生浮窗实播与会话联动尚未验证，仓库推荐格式保持 v2。Codex V2 成品、预览、基准图和制作素材均未改动。

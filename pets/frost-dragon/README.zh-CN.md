@@ -9,7 +9,7 @@
 
 [看三态动效](preview/codex/v2/motion.gif) · [看全动作](preview/codex/v2/contact-sheet.png)
 
-角色版本 1.1.0（未发布） · [成品索引](metadata.json) · [更新记录](CHANGELOG.md)
+[下载高冷龙女 1.1.0](https://github.com/sparkwild/petx/releases/tag/frost-dragon%401.1.0) · [成品索引](metadata.json) · [更新记录](CHANGELOG.md)
 
 - [ChatGPT 兼容图集](targets/chatgpt/v2/spritesheet.webp)使用 V2 布局，包含本次升级的九组动作和 16 向注视。参阅[动画](preview/chatgpt/v2/motion.gif)和[云端验证](docs/chatgpt/v2/production.md)。
 - [Codex v3 候选成品](targets/codex/v3/)使用英文显示名 Frost Dragon。可查看[三态动效](preview/codex/v3/motion.gif)、[八向移动](preview/codex/v3/movement.gif)、[完整总览](preview/codex/v3/contact-sheet.png)和[验证记录](docs/codex/v3/validation.md)。下载[单文件预览](preview/codex/v3/preview.html)后在浏览器中打开，即可离线体验。

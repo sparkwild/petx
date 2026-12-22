@@ -11,7 +11,7 @@ A quiet, silver-haired dragon who gets to work at her laptop.
 
 [Watch the animation](preview/codex/v2/motion.gif) · [See all poses](preview/codex/v2/contact-sheet.png) · [See all 16 look directions](preview/codex/v2/look-directions.png)
 
-Frost Dragon 1.1.0 (unreleased) · [Package index](metadata.json) · [Changelog (Chinese)](CHANGELOG.md)
+[Download Frost Dragon 1.1.0](https://github.com/sparkwild/petx/releases/tag/frost-dragon%401.1.0) · [Package index](metadata.json) · [Changelog (Chinese)](CHANGELOG.md)
 
 The [ChatGPT sheet](targets/chatgpt/v2/spritesheet.webp) brings the 1.1.0 artwork to the v2 layout with nine actions and 16 gaze directions. See the [motion preview](preview/chatgpt/v2/motion.gif) and [cloud validation record (Chinese)](docs/chatgpt/v2/production.md).
 
