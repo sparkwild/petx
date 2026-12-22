@@ -25,6 +25,6 @@ Point your agent at the pet's installation guide. It lists the files to copy, ho
 
 ## Compatibility and contributing
 
-Frost Dragon 1.0.0 uses the [Codex v2 package](pets/frost-dragon/targets/codex/v2/). The [compatibility notes (Chinese)](docs/compatibility.md) distinguish format support from verified playback and live agent status. Clients that accept the same files share one package. See [versioning (Chinese)](docs/versioning.md) for the directory layout and migration guide.
+Frost Dragon 1.1.0 adds an [eight-direction Codex v3 preview](pets/frost-dragon/preview/codex/v3/movement.gif). The [Codex v2 package](pets/frost-dragon/targets/codex/v2/) remains recommended pending native playback tests. The separate [ChatGPT version](pets/frost-dragon/docs/chatgpt/v2/production.md) has a [nine-action preview](pets/frost-dragon/preview/chatgpt/v2/motion.gif). The [compatibility notes (Chinese)](docs/compatibility.md) distinguish format support from verified playback and live agent status. Clients that accept the same files share one package. See [versioning (Chinese)](docs/versioning.md) for the directory layout and migration guide.
 
 See the [contribution guide (Chinese)](CONTRIBUTING.md), [asset provenance (Chinese)](ASSET_SOURCES.md), and [license scope (Chinese)](LICENSING.md). The MIT license covers original documentation, not the character artwork or pet assets.

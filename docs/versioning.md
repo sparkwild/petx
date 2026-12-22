@@ -1,6 +1,6 @@
 # PetX 版本管理
 
-以[高冷龙女](../pets/frost-dragon/README.zh-CN.md)为例，`frost-dragon` 标识角色，`1.0.0` 标识角色成品版本，`codex/v2` 标识客户端和文件格式。调整仓库目录不会改变已安装的成品或角色版本。
+以[高冷龙女](../pets/frost-dragon/README.zh-CN.md)为例，`frost-dragon` 标识角色，`1.1.0` 标识角色成品版本，`codex/v2` 标识客户端和文件格式。调整仓库目录不会改变已安装的成品或角色版本。
 
 ## 如何找到成品
 
@@ -17,6 +17,8 @@
 | `metadata.json`、`CHANGELOG.md` | 成品索引和角色更新记录，留在仓库中 |
 
 安装 Codex 包时，从同一成品目录取出 `pet.json` 和 `spritesheet.webp`。核对清单中的角色 ID、图集路径及 `spriteVersionNumber`，确认其与索引、图集规格一致。按角色 README 中的安装步骤处理已有目录。
+
+[ChatGPT 兼容版](../pets/frost-dragon/docs/chatgpt/v2/production.md)只需图集。1.1.0 的 `chatgpt/v2` 和 `codex/v2` 使用相同网格，但前者沿用本次升级的姿势，后者保留旧版像素。选取成品时应同时匹配客户端与格式。
 
 ## 如何升级
 

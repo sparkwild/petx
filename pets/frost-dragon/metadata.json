@@ -4,13 +4,26 @@
     "en": "Frost Dragon",
     "zh-CN": "高冷龙女"
   },
-  "version": "1.0.0",
+  "version": "1.1.0",
   "targets": {
     "codex": {
       "recommended": "v2",
       "versions": {
         "v2": {
           "path": "targets/codex/v2",
+          "spriteVersionNumber": 2
+        },
+        "v3": {
+          "path": "targets/codex/v3",
+          "spriteVersionNumber": 3
+        }
+      }
+    },
+    "chatgpt": {
+      "recommended": "v2",
+      "versions": {
+        "v2": {
+          "path": "targets/chatgpt/v2",
           "spriteVersionNumber": 2
         }
       }

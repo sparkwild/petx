@@ -25,6 +25,6 @@
 
 ## 兼容性与贡献
 
-高冷龙女 1.0.0 提供 [Codex v2 成品](pets/frost-dragon/targets/codex/v2/)。[兼容清单](docs/compatibility.md)分别记录格式解析、实际播放和智能体状态联动。兼容的客户端共用同一份成品。目录结构和旧路径迁移方式见[版本管理规范](docs/versioning.md)。
+高冷龙女 1.1.0 新增 [Codex v3 八向移动预览](pets/frost-dragon/preview/codex/v3/movement.gif)。原生实播验证前，桌面端仍推荐 [Codex v2 成品](pets/frost-dragon/targets/codex/v2/)。另有 [ChatGPT 兼容版](pets/frost-dragon/docs/chatgpt/v2/production.md)和[九组动作预览](pets/frost-dragon/preview/chatgpt/v2/motion.gif)。[兼容清单](docs/compatibility.md)分别记录格式解析、实际播放和智能体状态联动。兼容的客户端共用同一份成品。目录结构和旧路径迁移方式见[版本管理规范](docs/versioning.md)。
 
 参阅[贡献指南](CONTRIBUTING.md)、[素材来源](ASSET_SOURCES.md)和[许可范围](LICENSING.md)。MIT 仅适用于原创文档，不覆盖角色插画或桌宠素材。
